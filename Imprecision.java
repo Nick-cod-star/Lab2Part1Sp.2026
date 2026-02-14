@@ -1,52 +1,52 @@
+import java.util.Scanner;
+
 /**
- * Impercision, Get To Know You, and Diamond
+ * Lab 2 has three challenges that are combined under one Public Class Manin:
+ * Imprecision, Get To Know You, and Diamond.
+ * The Imprecision class demonstrates floating-point math, escape sequences, and console shapes.
  * @author Cristian Paraschiv
  * @version v1.0
  * @since 02/10/2026
  */
-public class Imprecision
-{
-    public static void main(String [] args) {   
+public class Imprecision {
+    public static void main(String[] args) {
+        // vars including the constants
+        double x, y, z;
         
-//Imprecision
+        Scanner input = new Scanner(System.in);
 
-/**Illustrates floating point imprecision when using large numbers
- * or very small numbers
- */
-        double x = 12345.6789e200;
-        double y,z;
-        y=1/x;
-        z=x*y;     
+        // Part 1 - Imprecision
         
+        x = 12345.6789e200;
+        y = 1 / x;
+        z = x * y;
+
+        // output
         System.out.println("The value of x is: " + x);
         System.out.println("The value of y is: " + y);
         System.out.println("The value of z is: " + z);
-        System.out.println("The value of 1-z is: " +
-                            "this adds more to the print" + (1-z));
+        System.out.println("The value of 1-z is: " + (1 - z) + "\n");
 
-//GetToKnowYou
+        // Part 2 - Get To Know You
+        
+        System.out.println("Cristian Paraschiv\nAlcohol and Other Drugs Studies\nBiking is my favorite hobby\n");
 
-/**
- * Get To Know You - Using one single println statement, the application prints out a new ln
- * for each new information.
- */
+        // Part 3 -  Diamond shape
+        /**
 
-        System.out.println("Cristian Paraschiv\nAlcol and Other Drugs Studies is my major\n" +
-                            "Biking is my favorite hobby");
-                            
-// Diamond
-/**
- * This java application pints out a diamond shape that is made with 
- * asterisks. There are 7 print statements, and on the line
- * four are 7 stars.
- */
+         * This java application pints out a diamond shape that is made with 
 
-        System.out.println("   *   ");
-        System.out.println("  ***  ");
-        System.out.println(" ***** ");
+         * asterisks. There are 7 print statements, and on the line
+
+         * four are 7 stars.
+
+         */
+        System.out.println("   *");
+        System.out.println("  ***");
+        System.out.println(" *****");
         System.out.println("*******");
-        System.out.println(" ***** ");
-        System.out.println("  ***  ");
-        System.out.println("   *   ");
+        System.out.println(" *****");
+        System.out.println("  ***");
+        System.out.println("   *");
     }
 }
